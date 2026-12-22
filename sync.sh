@@ -42,6 +42,10 @@ cp "$HOME_DIR/cc-work/PROBLEMS_SOLVED.md" "$DOTFILES_DIR/" 2>/dev/null || true
 echo "  → CLAUDE.md"
 cp "$HOME_DIR/cc-work/CLAUDE.md" "$DOTFILES_DIR/CLAUDE.md" 2>/dev/null || true
 
+# --- HOWTO.md (complete setup guide) ---
+echo "  → HOWTO.md"
+cp "$HOME_DIR/cc-work/HOWTO.md" "$DOTFILES_DIR/HOWTO.md" 2>/dev/null || true
+
 # --- Demo Factory Scripts (reference) ---
 echo "  → demo-feature-factory/scripts/"
 mkdir -p "$DOTFILES_DIR/demo-scripts"
