@@ -95,3 +95,7 @@ zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
 if [[ -f ~/cc-work/PHONE_FIRST_RECOMMENDATIONS.md ]]; then
     echo "📱 Phone-First Dev: $(grep -c '^| [0-9]' ~/cc-work/PHONE_FIRST_RECOMMENDATIONS.md) recommendations tracked"
 fi
+
+# One-word workspace restore
+alias restore='~/cc-work/dotfiles/apply.sh && source ~/.zshrc && echo "✅ Workspace restored"'
+alias syncws='~/cc-work/dotfiles/sync.sh && cd ~/cc-work/dotfiles && git add -A && git commit -m "sync $(date +%F)" && git push && echo "✅ Workspace synced"'
